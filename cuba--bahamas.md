@@ -1,7 +1,4 @@
-December 2016 
-On the outside looking in. A stranger, wonders crowded streets: Thinking, feeling, being.
-Sharing one dimension, but living in a separate reality. Finding place, loving self, remembering just to breathe. Just to be..
-----------------------------
+
 Alone on the road. nov 2016
 There are always two sides to a story, and though this journey of mine may seem glamorous, It's not always easy living on the road. It's been 3 years since this bird spread its wings, and many places have been seen, friendships made, experiences enjoyed, and challenges faced along the way.
 What you may see, and hear from me are the peaks of these experiences. What you may not realise is that there were many swamps to trudge, and mountains to climb along the way.

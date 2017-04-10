@@ -16,3 +16,13 @@ Cuba has been some what stagnate for the last 58 years, and the government is de
 Despite the government's failed attempts to bringing prosperity to it's country, people have adapted and persevered. They make dude with what they have, and manifest a life rich in creativity & culture.
 Cuba opened my eyes to life within a failed Communist country where a utopian vision of society was corrupted by the ones who rose to power. My experience gave me perspective of the freedom and privilege I have as an American citizen. I am humbled and grateful for the opportunities that have brought me here, and I will remember this experience forever.
 ~Turning the page to the next chapter~
+
+---------------------------------------------------------------------------------
+september 2016
+An unbelievable opportunity just came my way in a time when I needed it most.
+I came to Miami to work on a boat in mid august, but have been left waiting for the last month and a half due to a series of set backs. so in the time waiting, I did a work/trade teaching windsurfing to a wonderful couple for a place to stay. It was perfect
+I took on a second work/trade with an older couple, but It turned out to be a total nightmare... The older woman was a obsessive hoarder with 10 little yapy dogs, and two stagnate adult sons still living at home. I worked with what i had, and made the best of it, but needed to leave that toxic environment after she went crazy on me.
+I packed the bag and hit the road again with no where to go. A situation I am all to familiar with. That day a man messaged me on a crew finder site to see if i was available to work on his boat. We arranged to meet up the next day, so I crashed at the airport that night and caught the morning train to meet him.
+Long story short, I got the job and have a place to stay on the boat! I will be the first mate on a 53ft boat traveling the world. We will start our adventure in the Caribbean, and work our way to central america, south america, the pacific islands, and eventually all the way to the Philippines!!!! I'm getting paid to do this, holy shit!!
+Goes to show how the universe always comes full circle. 
+Feeling blessed and at ease..
